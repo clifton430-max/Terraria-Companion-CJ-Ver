@@ -1,14 +1,12 @@
 # Terraria-companion
 
-A macOS desktop companion. A small team of Terraria-style professionals in suits lives on your desktop: they walk along the bottom of the screen, stand on your windows, give occasional reminders, play chess with you, help with homework and answer questions. A Terraria-style world runs behind your windows, and the team can build a town there on their own.
+A macOS desktop companion. A small team of Terraria-style professionals in suits lives on your desktop: they walk along the bottom of the screen, stand on your windows, give occasional reminders, play chess with you, help with studies and answer questions. A Terraria-style world runs behind your windows, and the team can build a town there on their own.
 
 | Feature | Details |
 | --- | --- |
-| **Characters** | Six original professionals in suits, drawn from Terraria's own player sprites (no add-on character packs) |
-| **Voices** | None. No voice lines and no hit, pick-up or grab noises. Only neutral effects play (tool swings, pickaxe hits, eating) |
+| **Characters** | Six original professionals in suits, drawn from Terraria's own player sprites |
 | **Dialogue** | Courteous and concise |
 | **Chat persona** | The AI chat answers as a professional assistant |
-| **Add-ons** | Resource packs and add-ons (skins, voice packs, replacement boss art, sound packs) are never loaded |
 
 ## The team
 
