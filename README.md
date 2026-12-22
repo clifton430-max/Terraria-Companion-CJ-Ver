@@ -1,14 +1,23 @@
 # Terraria-companion
 
-A macOS desktop companion. A small team of Terraria-style professionals in suits lives on your desktop: they walk along the bottom of the screen, stand on your windows, give occasional reminders, play chess with you, help with studies and answer questions. A Terraria-style world runs behind your windows, and the team can build a town there on their own.
+Six companions live on your Mac, and a Terraria world runs behind your windows. Open the menu to choose your team, explore the world yourself, or let the team build a town.
 
-| Feature | Details |
-| --- | --- |
-| **Characters** | Six original professionals in suits, drawn from Terraria's own player sprites |
-| **Dialogue** | Courteous and concise |
-| **Chat persona** | The AI chat answers as a professional assistant |
+![The Characters menu open over a forest, hills and caves on the desktop](docs/screenshots/menu-and-world.png)
 
-## Try the desktop tools
+## Put the world behind your windows
+
+Open **World** and turn on **Show a Terraria world behind my windows**. Drag the exposed desktop to look around, or use the menu bar’s **Let the Team Play (Build a House)** command to watch the team build.
+
+![The background world with forested mountains, trees and a grassy hillside](docs/screenshots/world.png)
+
+## Inside the menu
+
+Double-click a companion to open the menu. Choose **Characters** to bring another member of the team onto your desktop, or open **Combat** to equip a weapon and start training.
+
+![Full menu with Avery, the combat inventory and training controls](docs/screenshots/menu.png)
+
+<details>
+<summary>More screenshots — building and combat</summary>
 
 **1.** Double-click a team member to open the menu. Under **Desktop**, choose a block and click **Start building**. Click to place a block and right-click to remove it.
 
@@ -18,7 +27,11 @@ A macOS desktop companion. A small team of Terraria-style professionals in suits
 
 ![Combat panel showing the Rustic Sword, weapon stats and training controls](docs/screenshots/combat.png)
 
+</details>
+
 ## The team
+
+The team can give reminders, play chess, help with studying and answer questions in chat.
 
 | Name | Role | Suit |
 | --- | --- | --- |
@@ -32,7 +45,7 @@ A macOS desktop companion. A small team of Terraria-style professionals in suits
 ## Requirements
 
 - macOS 14 or newer
-- **Terraria installed through Steam** on the same Mac. The characters, the world and the sounds are read from your own Terraria install at runtime, and none of the game's art is stored in this repository. Without Terraria the app still runs, but the characters can't be drawn.
+- **Terraria installed through Steam** on the same Mac. The characters, the world and the sounds are read from your own Terraria install at runtime, and the app ships without game assets. Without Terraria the app still runs, but the characters can't be drawn.
 - To build: Node.js 20+, Rust (via [rustup](https://rustup.rs)) and the Xcode Command Line Tools (`xcode-select --install`)
 - Optional: [Ollama](https://ollama.com) for the chat panel (the app picks a supported local model)
 
