@@ -1824,10 +1824,15 @@ mod tests {
         assert_eq!(loaded.cursor_mode, CursorMode::Ride);
         assert_eq!(loaded.boss_difficulty, BossDifficulty::Expert);
 
-        // Unknown enum values in a hand-edited file fall back to defaults instead of failing.
+        // A retired cursor mode should not reset unrelated preferences.
         fs::write(&path, r#"{"cursorMode": "teleport", "scale": 4}"#).unwrap();
         let fallback = load(&path);
-        assert_eq!(fallback, Prefs::default(), "an invalid field makes the whole file fall back safely");
+        assert_eq!(fallback.cursor_mode, CursorMode::Off);
+        assert_eq!(fallback.scale, 4);
+
+        // Malformed fields still trigger the full fallback.
+        fs::write(&path, r#"{"cursorMode": false, "scale": 4}"#).unwrap();
+        assert_eq!(load(&path), Prefs::default());
         // An empty or symbol-only word becomes the default word.
         assert_eq!(sanitize_word("!!!"), "TERRARIA");
     }
