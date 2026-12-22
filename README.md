@@ -8,6 +8,16 @@ A macOS desktop companion. A small team of Terraria-style professionals in suits
 | **Dialogue** | Courteous and concise |
 | **Chat persona** | The AI chat answers as a professional assistant |
 
+## Try the desktop tools
+
+**1.** Double-click a team member to open the menu. Under **Desktop**, choose a block and click **Start building**. Click to place a block and right-click to remove it.
+
+![Desktop panel with block choices and invisible platform controls](docs/screenshots/desktop.png)
+
+**2.** Open **Combat** and select a weapon to see its stats. Choose **Start training**, then **Attack** to try it on a dummy.
+
+![Combat panel showing the Rustic Sword, weapon stats and training controls](docs/screenshots/combat.png)
+
 ## The team
 
 | Name | Role | Suit |
